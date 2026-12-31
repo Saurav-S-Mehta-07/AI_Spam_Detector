@@ -1,0 +1,25 @@
+{
+  "class_distribution": {
+    "GENUINE": 4516,
+    "SPAM": 642
+  },
+  "class_labels": [
+    "GENUINE",
+    "SPAM"
+  ],
+  "dataset_records": 5158,
+  "preprocessing": "src.preprocessing.preprocess_text",
+  "random_seed": 42,
+  "selected_algorithm": "Linear SVM",
+  "selected_metrics": {
+    "accuracy": 0.9864341085271318,
+    "false_negatives": 13,
+    "false_positives": 1,
+    "spam_f1": 0.9426229508196722,
+    "spam_precision": 0.9913793103448276,
+    "spam_recall": 0.8984375
+  },
+  "test_records": 1032,
+  "test_size": 0.2,
+  "training_records": 4126
+}
